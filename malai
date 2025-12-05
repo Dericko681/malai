@@ -1,0 +1,6 @@
+#!/bin/bash
+# Simple launcher for MALAI model
+
+cd /home/derick/projects/bootcamps/malAI
+source finetune_env/bin/activate
+python easy_chat.py
